@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 popular chart setups vs. random entry</title>
+<meta name="description" content="Backtest of 10 popular retail chart setups on Nifty 50 stocks and 12 world indices, compared with random entry.">
+<meta property="og:title" content="10 popular chart setups vs. buying at random: none of them wins">
+<meta property="og:description" content="Nifty 50 stocks over 10 years and 12 world indices over 20 years. Code and every trade are public.">
+<meta property="og:image" content="https://haridutt12.github.io/Portfolio_website/setup-truth/chart.png">
+<meta property="og:url" content="https://haridutt12.github.io/Portfolio_website/setup-truth/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="10 popular chart setups vs. buying at random: none of them wins">
+<meta name="twitter:description" content="Nifty 50 stocks over 10 years and 12 world indices over 20 years. Code and every trade are public.">
+<meta name="twitter:image" content="https://haridutt12.github.io/Portfolio_website/setup-truth/chart.png">
+<style>
+body{margin:0;background:#fff;color:#141517;font:17px/1.55 system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:32px max(5vw,16px)}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-.02em;margin:0 0 12px}
+p{color:#4b4f56;max-width:46em}
+img{width:100%;height:auto;border:1px solid #e3e4e6;margin:18px 0}
+a{color:#c23c00}
+</style>
+</head>
+<body>
+<main>
+<h1>10 popular chart setups vs. buying at random: none of them wins</h1>
+<p>I backtested the 10 setups most often sold to retail traders on Nifty 50 stocks (2016 to 2026) and 12 major world indices (2006 to 2026). Each setup was compared with entering at random under the same exit rules. None beat random entry on a strict test, and the 20-day breakout did worse.</p>
+<img src="chart.png" alt="Chart: average edge per trade of 10 chart setups versus random entry, for Nifty 50 stocks and 12 world indices. All ranges cross zero except the 20-day breakout on Nifty 50 stocks, which is below.">
+<p>Method: daily data from Yahoo Finance; entry at the next day's open; stop 2x ATR, target 4x ATR, max 20 days; 0.25% costs per trade. Code and every trade: <a href="https://github.com/haridutt12/indian-stock-screener/tree/main/reports">github.com/haridutt12/indian-stock-screener</a>. Personal views, not investment advice.</p>
+<p><a href="https://haridutt12.github.io/Portfolio_website/">Hari Dutt Parashar, Python quant developer</a></p>
+</main>
+</body>
+</html>
