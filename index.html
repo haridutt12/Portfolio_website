@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Hari Dutt Parashar, Python quant developer">
+<meta property="og:description" content="Market data pipelines, index rebalancing and AI-native engineering. Open to remote contract and full-time work.">
+<meta property="og:url" content="https://haridutt12.github.io/Portfolio_website/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23111214%22/%3E%3Crect x=%2222%22 y=%224%22 width=%223%22 height=%2224%22 fill=%22%23ff4f00%22/%3E%3C/svg%3E">
+<title>Hari Dutt Parashar</title>
+<meta name="description" content="Hari Dutt Parashar, Python quant developer: index rebalancing, market data pipelines and AI-native engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a quant developer's portfolio, read by recruiters and clients in under a minute
+   IDEA a precision instrument: a career read off one long calibrated scale, like a trading terminal ruler
+   PICTURE a full-width timeline at true time scale, 2019 to now, each role a measured segment, orange pointer at today
+   COLOUR aluminium ground, black ink, orange pointer #ff4f00; night graphite #141517
+   TYPE Geist 600 display + Geist text, Geist Mono for figures
+   LAYOUT laptop: name and links across the top, scale full width beneath, then two-column sections; phone: stacked, scale turns into a vertical ruler */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#111214,#ececee);--mute:light-dark(#55585e,#9a9da3);--rule:light-dark(#c9cbcf,#33363b);--acc:#ff4f00;--acc2:light-dark(#c23c00,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;margin:0;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:end}
+h1{font-weight:600;font-size:clamp(36px,5.4vw,60px);line-height:1.02;letter-spacing:-.025em;margin:0}
+.role{font-size:clamp(17px,1.6vw,20px);margin:12px 0 0;color:var(--mute);max-width:38em}
+.role b{color:var(--ink);font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:2px;text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--bg);outline:none}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.primary:hover{background:var(--acc2);border-color:var(--acc2)}
+.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--mute)}
+.meta span{white-space:nowrap}
+.meta b{color:var(--ink);font-weight:500}
+.scale{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--panel)}
+.fig{position:relative;height:250px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Geist,system-ui,sans-serif;paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:10px}
+h2{font-size:clamp(24px,2.6vw,32px);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0 0 6px}
+.lede{color:var(--mute);margin:0 0 22px;max-width:44em}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.cell{background:var(--bg);padding:22px}
+.cell h3{margin:0 0 8px;font-size:18px;font-weight:600;letter-spacing:-.01em}
+.cell p{margin:0;color:var(--mute);font-size:15px}
+.num{font-family:"Geist Mono",ui-monospace,monospace;font-size:clamp(30px,3.4vw,42px);font-weight:500;letter-spacing:-.03em;color:var(--ink);line-height:1;display:block;margin-bottom:10px}
+.num i{font-style:normal;color:var(--acc2)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
+.xp{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.xp li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.xp .when{font-family:"Geist Mono",monospace;font-size:13px;color:var(--mute);white-space:nowrap;padding-top:3px}
+.xp .what b{display:block;font-weight:600}
+.xp .what span{color:var(--mute);font-size:15px}
+.xp ul{margin:8px 0 0;padding-left:18px;font-size:15px}
+.xp ul li{display:list-item;border:0;padding:2px 0}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:2px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .tag{font-family:"Geist Mono",monospace;font-size:13px;color:var(--acc2)}
+.card h3{margin:0;font-size:20px;font-weight:600;letter-spacing:-.01em}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.card .stack{font-family:"Geist Mono",monospace;font-size:13px;color:var(--mute)}
+.card .go{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:6px}
+.card .go a{font-size:14px;font-weight:500;text-decoration:none;border-bottom:2px solid var(--acc);padding:6px 0;margin-right:14px}
+.card .go a:hover{color:var(--acc2)}
+.card .note{font-size:13px;color:var(--mute)}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.skills div{padding:12px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;font-size:15px}
+.skills b{font-weight:600}
+.skills span{color:var(--mute)}
+footer{background:var(--ink);color:var(--bg)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center}
+footer h2{color:var(--bg)}
+footer p{margin:0;opacity:.75}
+footer .btn{border-color:var(--bg);color:var(--bg)}
+footer .btn:hover{background:var(--bg);color:var(--ink)}
+footer .btn.primary{border-color:var(--acc);color:#fff}
+.small{font-size:13px;opacity:.6;margin-top:22px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){header .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.links{justify-content:flex-start}.proj,.skills{grid-template-columns:minmax(0,1fr)}.fig{height:420px}}
+@media(max-width:420px){.skills div{grid-template-columns:minmax(0,1fr);gap:2px}.xp li{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap">
+    <div>
+      <h1>Hari Dutt Parashar</h1>
+      <p class="role"><b>Python quant developer.</b> I build the market data pipelines, prediction models and automation behind global equity index rebalancing, and I use AI coding agents every day to ship faster and fix old code.</p>
+    </div>
+    <nav class="links" aria-label="Contact and profiles">
+      <a class="btn primary" href="mailto:ashariduttparashar@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/haridutt12">LinkedIn</a>
+      <a class="btn" href="https://github.com/haridutt12">GitHub</a>
+    </nav>
+    <div class="meta">
+      <span>Senior Associate, <b>Morgan Stanley</b></span>
+      <span>Based in <b>Mumbai, India</b></span>
+      <span>Works <b>US or UK hours</b></span>
+      <span>Open to <b>remote, contract or relocation</b></span>
+      <span>ashariduttparashar@gmail.com</span>
+    </div>
+  </div>
+</header>
+
+<section class="band scale" aria-label="Career timeline">
+  <div class="wrap">
+    <div class="fig" id="tl" role="img" aria-label="Career timeline from 2019 to today: Trusting Social, NCDEX, Evalueserve, Morgan Stanley"></div>
+    <div class="cap"><span>Seven years on one scale, from cloud infrastructure to quant research to index rebalancing at a Tier-1 bank.</span><span>B.Tech IT 2019, EPAT 2021, CFA Level I candidate</span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What I'm good at</h2>
+    <p class="lede">Three things I do every week, and what clients and teams get out of them.</p>
+    <div class="grid3">
+      <div class="cell"><span class="num">3<i> regions</i></span><h3>Index rebalancing</h3><p>Python pipelines behind equity index rebalances in the US (S&amp;P, Russell, Nasdaq, CRSP), Asia and Europe. These events drive hundreds of billions of dollars in gross notional trading.</p></div>
+      <div class="cell"><span class="num">&lt;1<i> hour</i></span><h3>Automation that saves a day</h3><p>Automated the post-announcement workflow so client files go out within an hour of an index announcement after the US close, instead of at the next day's open.</p></div>
+      <div class="cell"><span class="num">18<i> months</i></span><h3>AI-native engineering</h3><p>Helped drive my team's move to agentic coding tools (Claude Code, Codex CLI). I write the skills and guardrails that keep agent output reliable, and used them to migrate repositories to Python.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <h2>Experience</h2>
+      <p class="lede">Banking, quant research and engineering, in that order of depth.</p>
+    </div>
+    <ul class="xp">
+      <li><span class="when">2025 to now</span><div class="what"><b>Morgan Stanley</b><span>Senior Associate, Quantitative Researcher, Mumbai</span>
+        <ul>
+          <li>Python prediction models for upcoming index changes; the desk's estimates rank among the most accurate on the Street.</li>
+          <li>Multi-vendor data reconciliation (Bloomberg, Refinitiv) that catches ticker changes and corporate-action breaks before they reach rebalance numbers.</li>
+          <li>Client-facing every quarter: trade support, backtests and factor attribution for event-driven traders.</li>
+          <li>ISG-GMG Team Award 2025.</li>
+        </ul></div></li>
+      <li><span class="when">2023 to 2025</span><div class="what"><b>Evalueserve</b><span>Quantitative Developer, Gurugram</span>
+        <ul><li>Built equity long/short quant investment strategies in Python for a global investment bank, with backtest data from Bloomberg and Markit, and REST, gRPC and GraphQL APIs to serve it.</li></ul></div></li>
+      <li><span class="when">2020 to 2023</span><div class="what"><b>NCDEX</b><span>Quant Analyst, Mumbai</span>
+        <ul><li>Options-strategy analytics, and trained exchange members on derivatives, from spreads to delta-neutral strategies.</li></ul></div></li>
+      <li><span class="when">2019 to 2020</span><div class="what"><b>Trusting Social</b><span>Junior Site Reliability Engineer, Pune</span>
+        <ul><li>Autoscaling cloud infrastructure for an eKYC product used by Vodafone India, cutting infrastructure cost by 75%.</li></ul></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Things I've built</h2>
+    <p class="lede">Side projects I designed and shipped myself, most of them built with AI coding agents.</p>
+    <div class="proj">
+      <article class="card">
+        <span class="tag">Live app · Trading</span>
+        <h3>NiftyEdge</h3>
+        <p>An AI-powered stock screener for Indian retail traders. Scans Nifty 50 and Nifty 200 against 10 strategies, gives swing and intraday signals with entry, stop-loss and targets, scores daily market news sentiment with Claude, tracks every signal's P&amp;L and sends Telegram alerts.</p>
+        <span class="stack">Python · Streamlit · Claude API · Telegram</span>
+        <div class="go"><a href="https://stockscreener4.streamlit.app">Open the app</a><a href="https://github.com/haridutt12/indian-stock-screener">Code</a></div>
+      </article>
+      <article class="card">
+        <span class="tag">Strategy · Options</span>
+        <h3>Bank Nifty options strategy</h3>
+        <p>A systematic options-selling strategy on Bank Nifty driven by the Supertrend indicator, with rule-based entries, trailing stops, position management and a full backtest with P&amp;L analysis.</p>
+        <span class="stack">Python · pandas · backtesting</span>
+        <div class="go"><a href="https://github.com/haridutt12/BankNifty-Options-Strategy">Code</a></div>
+      </article>
+      <article class="card">
+        <span class="tag">Live site · Marketplace</span>
+        <h3>YogifyMe</h3>
+        <p>A one-stop yoga platform that compares yoga schools and retreats in Rishikesh, across India and abroad, with prices. I'm a certified yoga teacher, and this turns my teacher network into a product.</p>
+        <span class="stack">Web · lead generation</span>
+        <div class="go"><a href="https://yogifyme.com">Visit yogifyme.com</a></div>
+      </article>
+      <article class="card">
+        <span class="tag">AI tool · Legal research</span>
+        <h3>Vakeel Sahab</h3>
+        <p>An AI legal research assistant built for a practising advocate. It reads case documents, pulls out the facts, searches past judgments on Indian Kanoon and drafts a research memo.</p>
+        <span class="stack">Python · Flask · Gemini API · Indian Kanoon API</span>
+        <span class="note">Private build, not public yet.</span>
+      </article>
+      <article class="card">
+        <span class="tag">Book</span>
+        <h3>AI Is Dead</h3>
+        <p>My book, published on Amazon KDP. I handled the whole pipeline myself: writing, interior formatting, cover design and publishing.</p>
+        <span class="stack">Amazon Kindle Direct Publishing</span>
+      </article>
+      <article class="card">
+        <span class="tag">Engineering · Go</span>
+        <h3>myRedis</h3>
+        <p>A Redis implementation written from scratch in Go, to learn how an in-memory data store works under the hood.</p>
+        <span class="stack">Go</span>
+        <div class="go"><a href="https://github.com/haridutt12/myRedis">Code</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Toolkit</h2>
+    <p class="lede">What I reach for, in the order I reach for it.</p>
+    <div class="skills">
+      <div><b>Languages</b><span>Python (pandas, NumPy, SciPy, statsmodels, PyKX), SQL, Bash; working knowledge of kdb+/q</span></div>
+      <div><b>AI-native</b><span>Claude Code, Codex CLI, M365 Copilot; agent skills and guardrails; AI-assisted legacy migration and 0 to 1 builds</span></div>
+      <div><b>Market data</b><span>Bloomberg Terminal and Data License API, Refinitiv, Markit; multi-vendor reconciliation</span></div>
+      <div><b>Quant</b><span>Index methodology and rebalancing, corporate actions, flow estimation, backtesting, factor attribution, options</span></div>
+      <div><b>Engineering</b><span>Git, Docker, Kubernetes, AWS, Azure, GCP, CI/CD, REST, gRPC, GraphQL</span></div>
+      <div><b>Education</b><span>B.Tech IT, Jaypee Institute (2019); EPAT, QuantInsti (2021); CFA Level I candidate</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <h2>Have a data or automation problem?</h2>
+      <p>I take on remote contract work and full-time roles. Write to ashariduttparashar@gmail.com and I'll reply within a day.</p>
+    </div>
+    <nav class="links" aria-label="Contact">
+      <a class="btn primary" href="mailto:ashariduttparashar@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/haridutt12">LinkedIn</a>
+      <a class="btn" href="https://github.com/haridutt12">GitHub</a>
+    </nav>
+    <p class="small">Nothing here is confidential to any employer. Figures are as stated on my resume.</p>
+  </div>
+</footer>
+
+<script>
+{
+const roles=[
+ {n:"Trusting Social",r:"Site Reliability",s:2019.45,e:2020.2},
+ {n:"NCDEX",r:"Quant Analyst",s:2020.25,e:2023.05},
+ {n:"Evalueserve",r:"Quantitative Developer",s:2023.1,e:2025.55},
+ {n:"Morgan Stanley",r:"Quant Researcher",s:2025.6,e:null}
+];
+const t=new Date(),now=t.getFullYear()+t.getMonth()/12+t.getDate()/365;
+const s=document.getElementById('tl');
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;
+ const vert=W<560;
+ const y0=2019,y1=Math.max(now,2026.95);
+ let o='';
+ if(!vert){
+  const L=8,R=W-8,x=v=>L+(v-y0)/(y1-y0)*(R-L),base=150;
+  for(let y=y0;y<=Math.floor(y1);y++){
+   for(let q=0;q<4;q++){const v=y+q/4;if(v>y1)break;const X=x(v);o+=`<line x1="${X}" x2="${X}" y1="${base}" y2="${base+(q?8:18)}" stroke="var(--mute)" stroke-width="${q?1:1.5}"/>`}
+   o+=`<text x="${x(y)+4}" y="${base+34}" font-size="14" fill="var(--mute)">${y}</text>`;
+  }
+  o+=`<line x1="${L}" x2="${R}" y1="${base}" y2="${base}" stroke="var(--ink)" stroke-width="1.5"/>`;
+  roles.forEach((d,i)=>{
+   const a=x(d.s),b=x(d.e??now),cur=d.e===null,h=cur?54:38;
+   o+=`<rect x="${a}" y="${base-h}" width="${Math.max(b-a,2)}" height="${h}" fill="${cur?'var(--ink)':'var(--rule)'}"/>`;
+   const ty=i%2?base-h-30:base-h-12, tx=cur?b-12:a, an=cur?'end':'start';
+   o+=`<text x="${tx}" y="${ty-16}" font-size="15" font-weight="600" fill="var(--ink)" text-anchor="${an}">${d.n}</text><text x="${tx}" y="${ty+2}" font-size="13" fill="var(--mute)" text-anchor="${an}">${d.r}</text>`;
+  });
+  const X=x(now);
+  o+=`<line x1="${X}" x2="${X}" y1="40" y2="${base+18}" stroke="var(--acc)" stroke-width="2.5"/><polygon points="${X-7},${base+26} ${X+7},${base+26} ${X},${base+16}" fill="var(--acc)"/><text x="${X-6}" y="34" font-size="13" font-weight="600" fill="var(--acc2)" text-anchor="end">Today</text>`;
+  o+=`<text x="${L}" y="${H-14}" font-size="14" fill="var(--mute)">Now covering S&amp;P, Russell, Nasdaq and CRSP; before that TOPIX, Nifty, Hang Seng, CSI, KOSPI, STOXX, DAX and CAC 40</text>`;
+ } else {
+  const T=16,B=H-16,y=v=>T+(v-y0)/(y1-y0)*(B-T),ax=64;
+  for(let v=y0;v<=Math.floor(y1);v++){const Y=y(v);o+=`<line x1="${ax-14}" x2="${ax}" y1="${Y}" y2="${Y}" stroke="var(--mute)" stroke-width="1.5"/><text x="${ax-18}" y="${Y+5}" font-size="13" fill="var(--mute)" text-anchor="end">${v}</text>`}
+  o+=`<line x1="${ax}" x2="${ax}" y1="${T}" y2="${B}" stroke="var(--ink)" stroke-width="1.5"/>`;
+  roles.forEach(d=>{const a=y(d.s),b=y(d.e??now),cur=d.e===null;
+   o+=`<rect x="${ax}" y="${a}" width="${cur?26:16}" height="${Math.max(b-a,2)}" fill="${cur?'var(--ink)':'var(--rule)'}"/>`;
+   o+=`<text x="${ax+38}" y="${a+16}" font-size="15" font-weight="600" fill="var(--ink)">${d.n}</text><text x="${ax+38}" y="${a+34}" font-size="13" fill="var(--mute)">${d.r}</text>`});
+  const Y=y(now);o+=`<line x1="${ax-20}" x2="${W-8}" y1="${Y}" y2="${Y}" stroke="var(--acc)" stroke-width="2"/><text x="${W-8}" y="${Y-6}" font-size="13" font-weight="600" fill="var(--acc2)" text-anchor="end">Today</text>`;
+ }
+ s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${o}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+
+</body>
+</html>
